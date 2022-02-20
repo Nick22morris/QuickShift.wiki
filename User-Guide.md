@@ -14,7 +14,7 @@ This button will send you back to the home page.
 ### The Log Out Button
 This button will log you out and send you back to the homepage.
 ### The Upload Button
-This button will open a new tab titled "upload." In this tab, you will be able to upload the current schedule and email it. To begin, select the choose file button and choose the file you wish to upload. Once you have selected the file, click open. Note: this file must end in ._csv_ or ._xlxs_. Once you are done click _Upload Schedule_, do not click this if no file is uploaded. If you didn't f*** up you should be greeted with a _"File Uploaded Successfully."_ Below, you will see 5 buttons corresponding to each restaurant, upon clicking any of these buttons it will send the schedule to all the staff and return you to Home.
+This button will open a new tab titled "upload." In this tab, you will be able to upload the current schedule and email it. To begin, select the choose file button and choose the file you wish to upload. Once you have selected the file, click open. Note: this file must end in ._csv_ or ._xlxs_. Once you are done click _Upload Schedule_, do not click this if no file is uploaded. If you uploaded the file correctly, you should be greeted with a _"File Uploaded Successfully."_ Below, you will see 5 buttons corresponding to each restaurant, upon clicking any of these buttons it will send the schedule to all the staff and return you to Home.
 ### The Schedule Button
 This button will send you back to a public link in which anyone can view the current uploaded schedule. 
 ### The Availability Link
