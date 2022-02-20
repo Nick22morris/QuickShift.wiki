@@ -1,5 +1,5 @@
 # Welcome to the QuickShift wiki!
-QuickShift is a one-stop-shop for everything you need for creating a schedule.
+[QuickShift](www.quick-shift.us) is a one-stop-shop for everything you need for creating a schedule.
 
 ## Home
 When you navigate to [QuickShift](www.quick-shift.us) you will arrive at the home screen. There you will be greeted by 10 buttons, the top five serve as portals to the given restaurant's hub. To access these links you will need to sign in and have a manager account. Below, are the links for non-manager staff to view the current schedule.
