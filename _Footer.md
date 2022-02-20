@@ -1,0 +1,1 @@
+_The QuickShift Website was developed exclusively by Nick Morris. Nick Morris owns all intellectual property and possesses the intellectual rights in perpetuity throughout the universe. **Any attempt to infringe upon these rights shall be pursued with legal action.**_
