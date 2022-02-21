@@ -19,5 +19,13 @@ This button will open a new tab titled "upload." In this tab, you will be able t
 This button will send you back to a public link in which anyone can view the current uploaded schedule. 
 ### The Availability Link
 This link will send you back to a Google Sheet database that stores all staffs availability, email, and eligible positions. The first column will be everybody's email address. If there is no email address for a staff member, fill their box with "a@b.com." The second column houses everybody’s names. The next 14 columns hold everybody's availability (alternating between AM and PM). If that person is not available, put "x". If they are available to the server, put "s". If they are available to bartend, put "b". If they are available to host, put "h". If they are available to expo, put "e". The last column located at R2 holds the message that will be sent in the email containing the schedule. If you wish to type enter type "\n".
-### The Request off link
-To be continued...
+### The Requests Off link
+Upon clicking this link you will be redirected to Google Sheets, where you can view all requests. The Algorithm will override requests if there is not sufficient staff available. After generating the schedule, remember to delete all old requests.
+### The Needed Staff link
+Upon clicking this link you will be redirected to Google Sheets, where you can view all the amount of needed staff for each position.
+### The Request Off Form Button
+Upon clicking this link you will be redirected to Google Form, where staff can request off for a shift. You can share this link with all staff as well as create a QR code for in person at the restaurant. No sign-in or account is necessary for accessing this link.
+### The Generate Button
+With a click of this button, the schedule will be generated and displayed below. Be patient because it may take a moment.
+### The Download Button
+By clicking this link you can download the file as a _.csv_ file.
